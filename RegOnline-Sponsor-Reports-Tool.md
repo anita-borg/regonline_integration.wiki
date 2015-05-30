@@ -1,5 +1,5 @@
 =Deployment Overview=
-* Server is running at: [[http://52.8.24.90/|http://52.8.24.90/]].
+* Server is running at: [[http://52.8.24.90/|http://52.8.24.90/]], or [http://gracehopper.org/sponsor-registration-codes/](http://gracehopper.org/sponsor-registration-codes/).
 * Server [[Installation Instructions|Installation Instructions]].
 
 ==Server Deployment Details==
