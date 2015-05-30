@@ -4,7 +4,7 @@
 
 ==Server Deployment Details==
 
-The entire environment is run in a Python virtual environment.  The `regonline_integration/requirements.txt` file spells out the needed modules.  `regonline_integration/Makefile` details some of the software dependencies and installation steps necessary to set up this on a new server.
+The entire environment is run in a Python virtual environment.  The [`regonline_integration/requirements.txt`](../blob/sf-integration/requirements.txt) file spells out the needed modules.  `regonline_integration/Makefile` details some of the software dependencies and installation steps necessary to set up this on a new server.
 
 The `present.py` and `dataserver.py` web services are standalone Python web servers, which are reverse proxied by Nginx.  The `reg-online-export.py` data synchronization process is a standalone Python script.
 
