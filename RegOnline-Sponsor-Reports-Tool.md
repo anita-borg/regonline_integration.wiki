@@ -2,7 +2,7 @@
 * Server is running at: [[http://52.8.24.90/|http://52.8.24.90/]], or [http://gracehopper.org/sponsor-registration-codes/](http://gracehopper.org/sponsor-registration-codes/).
 * Server [[Installation Instructions|Installation Instructions]].
 
-== Server Deployment Details
+## Server Deployment Details
 
 The entire environment is run in a Python virtual environment.  The [`regonline_integration/requirements.txt`](../blob/sf-integration/requirements.txt) file spells out the needed modules.  [`regonline_integration/Makefile`](../blob/sf-integration/Makefile)details some of the software dependencies and installation steps necessary to set up this on a new server.
 
