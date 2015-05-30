@@ -10,10 +10,10 @@ The [`present.py`](../blob/sf-integration/present.py) and [`dataserver.py`](../b
 
 Nginx runs under it's default Ubuntu startup scripts.
 
-The other processes are managed by supervisord, the configuration of which is at [`/home/mhayward/regonline_integration/config/supervisord.conf`](../blob/sf-integration/config/supervisord.conf) and the startup script of which is [`/etc/init.d/supervisor`](../blob/sf-integration/deployment/supervisor`).
+The other processes are managed by supervisord, the configuration of which is at [`/home/mhayward/regonline_integration/config/supervisord.conf`](../blob/sf-integration/config/supervisord.conf) and the startup script of which is [`/etc/init.d/supervisor`](../blob/sf-integration/deployment/supervisor).
 
 On the server, software is installed in:
-* [`/home/matt/regonline_integration`](../blob/sf-integration/) - root of sf-integration branch of this code base
+* [`/home/matt/regonline_integration`](../tree/sf-integration/) - root of sf-integration branch of this code base
 ** Configuration is in the [`config/`](../blob/sf-integration/config/) subdirectory
 ** Persistent data is in the 'datastore/` subdirectory
 * [`dataserver.py`](../blob/sf-integration/dataserver.py) runs on internal port 5000
